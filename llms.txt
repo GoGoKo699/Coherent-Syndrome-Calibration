@@ -1,0 +1,21 @@
+# Coherent Syndrome Calibration
+
+> An exact spatial access theorem for learning static coherent rotation signs from CSS syndrome records, with a gate-model calibration protocol.
+
+## Science
+
+- [Model](science/model.md): binary CSS spaces, odd logical parity, the drift layer and the observable syndrome law.
+- [Address theorem](science/address_theorem.md): residual sign ambiguity, adaptive calibration, exact logical support condition and logical corrections.
+- [Calibration protocol](science/protocol.md): Pauli toggles, signed phase pulses, classical scores, finite-sample bounds and extraction-noise conditions.
+- [Extraction faults](science/extraction.md): robustness of the estimator and an explicit limit to transferring the converse.
+- [Related work](references/RELATED_WORK.md): what syndrome calibration and the coherent-sign no-go already establish.
+- [Bibliography](references/references.bib): sources and teaching anchor.
+
+Read the model before transferring the lower bound to a device with different controls. The bound counts sites with a trusted signed phase reference. The constructive circuit also uses known Pauli X gates and does not supply a threshold for faulty quantum error correction. An extraction error that supplies an independent signed phase can change the effective access set.
+
+## Learning and verification
+
+- [Learning entry](learning/README.md): one route through Preskill's error-correction chapter and the project.
+- [Preskill bridge](learning/PRESKILL_BRIDGE.md): source sections, notation and steps that connect them to the theorem.
+- [Milestones](learning/MILESTONES.md): exactly 30 ordered project steps.
+- [Verification](verification/README.md): command, expected checks and scope.

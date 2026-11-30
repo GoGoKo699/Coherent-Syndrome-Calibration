@@ -14,7 +14,7 @@ For a fixed character of the syndrome, call its ideal measured parity $Y_h$. Let
 a_h=\prod_{\ell}(1-2p_\ell(h)),
 ```
 
-where $p_\ell(h)$ is the probability that a fault at location $\ell$ propagates to a Pauli that flips the chosen parity. If at most $L$ locations can flip it and each $p_\ell(h)$ is bounded by $p<1/2$, the observed score has the right sign and needs at most a factor $(1-2p)^{-2L}$ in the sample upper bound. Bounded-depth, bounded-degree extraction and bounded-weight relevant checks give a bounded backward cone. Independent classical readout flips are the special case with one location per syndrome bit. A correlated mask can preserve the converse while erasing the signal, for example by randomizing the parity.
+where $p_\ell(h)$ is the probability that a fault at location $\ell$ propagates to a Pauli that flips the chosen parity. If at most $L$ locations can flip it and each $p_\ell(h)$ is bounded by $p\lt 1/2$, the observed score has the right sign and needs at most a factor $(1-2p)^{-2L}$ in the sample upper bound. Bounded-depth, bounded-degree extraction and bounded-weight relevant checks give a bounded backward cone. Independent classical readout flips are the special case with one location per syndrome bit. A correlated mask can preserve the converse while erasing the signal, for example by randomizing the parity.
 
 ## Fixed coherent extraction errors
 
