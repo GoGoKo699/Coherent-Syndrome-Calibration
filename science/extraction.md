@@ -41,7 +41,14 @@ Its induced operator norm is at most $\lvert\sin(2\alpha)\rvert$. An unweighted 
 
 This is the full sine factor in the ideal signal. The sign is correct whenever $\epsilon_h$ lies below the remaining cosine factor $\prod_{j\in h\setminus z}\cos(2\alpha_j)$.
 
-In the bias stage, the two independent weight factors at site $e$ compose $\mathcal D_{\alpha_e}$ and $\mathcal D_\delta$. The resulting score perturbation is at most $\epsilon_h\lvert\sin(2\alpha_e)\sin(2\delta)\rvert$. The ideal cosine factor here is $\prod_{j\in h\setminus\{e\}}\cos(2\alpha_j)\prod_{j\in(h\cap P)\setminus\{e\}}\cos(2\delta)$. A uniform positive difference between that factor and $\epsilon_h$ keeps the same power of the weak rotation magnitude in the round bound, with the constant set by the square of the inverse margin. A circuit-level sufficient bound on $\epsilon_h$ is the sum of diamond-norm channel errors over the parity's backward cone, by replacing the local gates one at a time. This uses the same supports for the ideal and faulty gates.
+In the bias stage, the two independent weight factors at site $e$ compose $\mathcal D_{\alpha_e}$ and $\mathcal D_\delta$. The resulting score perturbation is at most $\epsilon_h\lvert\sin(2\alpha_e)\sin(2\delta)\rvert$. The ideal cosine factor is
+
+```math
+C_{h,e,P}=\prod_{j\in h\setminus\{e\}}\cos(2\alpha_j)
+\prod_{j\in(h\cap P)\setminus\{e\}}\cos(2\delta).
+```
+
+A uniform positive difference between this factor and $\epsilon_h$ keeps the same power of the weak rotation magnitude in the round bound, with the constant set by the square of the inverse margin. A circuit-level sufficient bound on $\epsilon_h$ is the sum of diamond-norm channel errors over the parity's backward cone, by replacing the local gates one at a time. This uses the same supports for the ideal and faulty gates.
 
 ## When the converse changes
 

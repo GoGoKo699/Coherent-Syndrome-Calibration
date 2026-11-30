@@ -4,7 +4,7 @@
 
 Use binary vectors in $\mathbb F_2^n$ for Pauli supports. Write $X(h)=\prod_{j:h_j=1}X_j$, and write $Z(z)$ in the same way. The check spaces $C_X,C_Z$ satisfy $C_X\subseteq C_Z^\perp$, where ${}^\perp$ denotes the binary dot-product orthogonal complement. The code space is the common $+1$ eigenspace of the checks and encodes one logical qubit, so $\dim C_X+\dim C_Z=n-1$. A logical $Z$ representative $\ell_Z$ lies in $C_X^\perp\setminus C_Z$, and all representatives belong to $\ell_Z+C_Z$. Define
 ```math
-d_Z=\min_{z\in C_Z}\lvert\operatorname{supp}(\ell_Z+z)\rvert.
+d_Z=\min_{z\in C_Z}\lvert\mathrm{supp}(\ell_Z+z)\rvert.
 ```
 
 We assume $C_Z$ consists of even-weight words, the logical $Z$ coset consists of odd-weight words, and $d_Z\geq3$. Write $z\subseteq h$ for support inclusion. An element $z\in C_Z$ is visible if $z\subseteq h$ for some $h\in C_X$. For the address theorem, the visible elements must span $C_Z$. Section [Checking the code hypotheses](address_theorem.md#checking-the-code-hypotheses) gives a sufficient test and verifies it for odd rotated surface patches.

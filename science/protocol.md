@@ -2,7 +2,7 @@
 
 The inputs are the $X$- and $Z$-check supports, a visible $Z$-generator basis, a logical $Z$ representative supported in the available set $P$, and repeated access to the same drift layer on encoded blocks. Choose the shortest logical support if minimizing the number of biasable sites. On a rotated patch one may use any row. On a general code the cost of finding a shortest representative is separate from the calibration cost.
 
-For each $Z$ generator $z$, find coefficients of $X$ generators whose binary sum $h_z$ contains $z$. This is a binary linear system on the coordinates in $\operatorname{supp}(z)$. For each $e\in P$, choose an $X$ generator $h_e$ acting on that site. Such a generator exists because a unit vector orthogonal to $C_X$ would be an odd logical $Z$ word of weight one. For a particular $h$, multiply the signs of its chosen generator measurements to compute $Y_h$.
+For each $Z$ generator $z$, find coefficients of $X$ generators whose binary sum $h_z$ contains $z$. This is a binary linear system on the coordinates in $\mathrm{supp}(z)$. For each $e\in P$, choose an $X$ generator $h_e$ acting on that site. Such a generator exists because a unit vector orthogonal to $C_X$ would be an odd logical $Z$ word of weight one. For a particular $h$, multiply the signs of its chosen generator measurements to compute $Y_h$.
 
 ## One syndrome round
 
