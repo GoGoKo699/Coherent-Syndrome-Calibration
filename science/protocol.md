@@ -10,30 +10,28 @@ For each $Z$ generator $z$, find coefficients of $X$ generators whose binary sum
 2. In a biased round draw independent uniform signs $B_j$ for $j\in P$. Apply $\exp(iB_j\delta Z_j)$ in parallel at those sites, with $\delta=\pi/8$. In an unbiased round omit this layer.
 3. Extract the original $X$ syndrome. To measure a generator use an ancilla in $\lvert+\rangle$, a CNOT from the ancilla to each data qubit in the generator, and an $X$ measurement of the ancilla. The original $X$-check circuit needs no logical readout.
 
-The effective angle at site $j$ in step 3 is $\gamma_j=R_j\alpha_j+B_j\delta\,\mathbf 1_{j\in P}$ in a biased round and $R_j\alpha_j$ in an unbiased round. The trusted signed phase at a selected address can be implemented by one of the two opposite $Z$ rotations. This counts the capability to apply that trusted gate on that site, independently of where Pauli $X$ is available.
+The effective angle is $R_j\alpha_j$ at each unbiased site and $R_j\alpha_j+B_j\delta$ at a site receiving a signed bias. The trusted signed phase at a selected address can be implemented by one of the two opposite $Z$ rotations. This counts the capability to apply that trusted gate on that site, independently of where Pauli $X$ is available.
 
 ## Stage 1: Learn the stabilizer sign products
 
-For each generator $z$, use unbiased rounds and average the score $Y_{h_z}\prod_{j\in z}R_j$. All estimators can use the same rounds. The syndrome moment identity expands the score in products of the toggle signs. Independent uniform signs kill every term other than the one with support $z$:
+For each generator $z$, use unbiased rounds and average the score $Y_{h_z}\prod_{j\in z}R_j$. All estimators can use the same rounds. The syndrome moment identity expands the score in products of the toggle signs. Independent uniform signs kill every term other than the one with support $z$. The resulting stabilizer score is (4).
 ```math
 \mathbb E\left[Y_{h_z}\prod_{j\in z}R_j\right]
 =
 (-1)^{|z|/2}\prod_{j\in z}\sin(2\alpha_j)
 \prod_{j\in h_z\setminus z}\cos(2\alpha_j).
-\tag{4}
 ```
 The cosine factors are positive. After removing the known $(-1)^{|z|/2}$, the score's sign equals $(-1)^{t\cdot z}$. This works at arbitrary magnitude profiles within the specified bounds, even where contributions cancel in the passive law.
 
 ## Stage 2: Learn signs on the addressed string
 
-Use biased rounds and average $Y_{h_e}R_eB_e$ for each $e\in P$, using the same records for all addresses. In the moment expansion any sine on another site has zero mean. At $e$, the weighted sine has zero mean and the weighted cosine has mean $-\sin(2\alpha_e)\sin(2\delta)$. Hence
+Use biased rounds and average $Y_{h_e}R_eB_e$ for each $e\in P$, using the same records for all addresses. In the moment expansion any sine on another site has zero mean. At $e$, the weighted sine has zero mean and the weighted cosine has mean $-\sin(2\alpha_e)\sin(2\delta)$. This gives the site-bias score (5).
 ```math
 \mathbb E[Y_{h_e}R_eB_e]
 =
 -\sin(2\alpha_e)\sin(2\delta)
 \prod_{j\in h_e\setminus\{e\}}\cos(2\alpha_j)
 \prod_{j\in(h_e\cap P)\setminus\{e\}}\cos(2\delta).
-\tag{5}
 ```
 The two independent signs $R_e,B_e$ and the absence of bias before the second toggle layer are required for this score. The sign of the negative of (5) yields $(-1)^{t_e}$. Combine the measured binary values $t\cdot z$ and $t_e$ in a binary linear system. When $P$ contains a logical support, its solutions are a single $C_X$ coset. One solution vector specifies the calibrated signs up to the gauge. The two data sets also yield the logical bit directly by summing $t_e$ along the supported logical representative and accounting for the known stabilizer products used to select that representative.
 

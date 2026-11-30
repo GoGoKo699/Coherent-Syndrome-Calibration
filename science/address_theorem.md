@@ -6,16 +6,15 @@ Let $P$ be the set of physical sites that admit trusted signed $Z$-phase biases 
 
 ## Fixed address sets
 
-Write $\mathbb F_2^P$ for the coordinate subspace supported in $P$. The residual sign symmetry under all controls supported in $P$ is
+Write $\mathbb F_2^P$ for the coordinate subspace supported in $P$. The residual sign symmetry under all controls supported in $P$ is given by (2).
 ```math
 G_P=C_Z^\perp\cap(\mathbb F_2^P)^\perp=(C_Z+\mathbb F_2^P)^\perp.
-\tag{2}
 ```
 For a sign shift $q\in G_P$, the angle at site $j$ changes from $R_j\alpha_j+\beta_j$ to $(-1)^{q_j}(R_j\alpha_j+\beta_j)$. This follows because $q$ vanishes on $P$ and the bias vanishes outside $P$. Every sine product in [the syndrome moment identity](model.md#syndrome-moment-identity) is invariant under the shift, since it has support $z\in C_Z$ and $q\cdot z=0$. The full record law is unchanged, including under adaptive choices of controls within $P$. For each fixed record prefix the action is the same, and the next-round syndrome law agrees for that action regardless of the prepared logical state.
 
 The bit that distinguishes the two cosets within a passive ambiguity class is $t\cdot\ell_Z$. On replacing the representative $\ell_Z$ by $\ell_Z+z$ with $z\in C_Z$, the bit changes by the already identifiable $t\cdot z$. If $\ell_Z\notin C_Z+\mathbb F_2^P$, binary duality yields $q\in G_P$ with $q\cdot\ell_Z=1$. This gives two indistinguishable sign vectors for distinct logical sign bits. Both can have the same magnitudes.
 
-If $\ell_Z\in C_Z+\mathbb F_2^P$, then every $q\in G_P$ obeys $q\cdot\ell_Z=0$. Since $C_X^\perp=C_Z+\operatorname{span}\{\ell_Z\}$, this gives $G_P\subseteq C_X$. The [two-stage protocol](protocol.md) measures $t\cdot z$ for a generator basis of $C_Z$ and $t_j$ at every $j\in P$, with arbitrarily small error given enough rounds. Those data specify $t+G_P$, from which the output coset $t+C_X$ follows. In particular one may take $P$ to be the support of a minimum logical $Z$ representative. The linear-algebra equivalence shows the precise condition on any allowed set, including sets larger than $d_Z$ that contain no logical support.
+If $\ell_Z\in C_Z+\mathbb F_2^P$, then every $q\in G_P$ obeys $q\cdot\ell_Z=0$. Since $`C_X^\perp=C_Z+\mathrm{span}\{\ell_Z\}`$, this gives $G_P\subseteq C_X$. The [two-stage protocol](protocol.md) measures $t\cdot z$ for a generator basis of $C_Z$ and $t_j$ at every $j\in P$, with arbitrarily small error given enough rounds. Those data specify $t+G_P$, from which the output coset $t+C_X$ follows. In particular one may take $P$ to be the support of a minimum logical $Z$ representative. The linear-algebra equivalence shows the precise condition on any allowed set, including sets larger than $d_Z$ that contain no logical support.
 
 ## A budget on adaptive transcripts
 
@@ -37,10 +36,9 @@ The cosets have opposite weight parities, so $A_s^*B_s$ is imaginary. Therefore 
 
 For $q\in C_Z^\perp$, shifting the signs multiplies $A_s$ by $(-1)^{q\cdot c_s}$ and $B_s$ by $(-1)^{q\cdot c_s+q\cdot\ell_Z}$. A shift in $C_X$ supplies only a common branch phase. A shift with $q\cdot\ell_Z=1$ reverses the conditional logical rotation while preserving every $p_s$. The two logical rotations may coincide as channels at special angles. In general, their difference obstructs recovery without the missing sign.
 
-For a fixed pair of rivals with branch angles $\pm\varphi_s$, the one-round minimax entanglement infidelity over all syndrome-dependent recovery channels is
+For a fixed pair of rivals with branch angles $\pm\varphi_s$, the one-round minimax entanglement infidelity over all syndrome-dependent recovery channels is given by (3).
 ```math
 \sum_s p_s\min\{\cos^2\varphi_s,\sin^2\varphi_s\}.
-\tag{3}
 ```
 The average rival channel in branch $s$ applies $I$ or $Z_L$ with probabilities $\cos^2\varphi_s$ and $\sin^2\varphi_s$. For a candidate recovery channel $\mathcal R_s$, its entanglement fidelities after these two alternatives are overlaps with orthogonal Bell states in its normalized Choi state, so their sum is at most one. This upper-bounds the average fidelity by the larger probability. Applying the more likely Pauli attains the bound with the same fidelity against each rival. With fully known rotations one may invert the normalized branch and attain zero infidelity in this ideal model. This recovery statement concerns information from the calibration record. Computing the branches and realizing their exact inverses are additional costs.
 
@@ -54,7 +52,7 @@ For $d=3$, label sites by $x+3y$. The following covers verify the condition dire
 
 | $Z$-generator support | $X$-check supports whose binary sum covers it |
 | --- | --- |
-| $1,2,4,5$ | $\{4,5,7,8\},\ \{1,2\}$ |
-| $3,4,6,7$ | $\{0,1,3,4\},\ \{6,7\}$ |
-| $0,3$ | $\{0,1,3,4\}$ |
-| $5,8$ | $\{4,5,7,8\}$ |
+| $1,2,4,5$ | $`\{4,5,7,8\},\ \{1,2\}`$ |
+| $3,4,6,7$ | $`\{0,1,3,4\},\ \{6,7\}`$ |
+| $0,3$ | $`\{0,1,3,4\}`$ |
+| $5,8$ | $`\{4,5,7,8\}`$ |

@@ -13,7 +13,7 @@ The same product rotation acts in each calibration interval:
 ```math
 U(\alpha)=\exp\!\left(i\sum_{j=1}^n\alpha_j Z_j\right),
 \qquad
-\alpha_j=(-1)^{t_j}a_j,\qquad 0<a_j<\frac{\pi}{4}.
+\alpha_j=(-1)^{t_j}a_j,\qquad 0\lt a_j\lt\frac{\pi}{4}.
 ```
 The unknown binary word $t$ contains the signs. Finite-shot guarantees use $0\lt \theta_{\min}\le a_j\le\theta_{\max}\lt \pi/4$. The amplitudes are coherent, and site signs can vary independently. The magnitudes need only satisfy the bounds for active sign estimation. They are treated as known for the generic passive classification and for predicting the entire corrected instrument from a sign estimate.
 
@@ -27,13 +27,13 @@ The output is a representative of $t+C_X$. Shifts by $C_X$ change the branch amp
 
 ## Syndrome moment identity
 
-Let $Y_h\in\{+1,-1\}$ be the product of the measured signs of the independent $X$ generators whose binary sum is $h$. Its expectation equals the expectation of $U^\dagger X(h)U$ on the input code state. For any real effective angle vector $\gamma$,
+Let $`Y_h\in\{+1,-1\}`$ be the product of the measured signs of the independent $X$ generators whose binary sum is $h$. Its expectation equals the expectation of $U^\dagger X(h)U$ on the input code state. For any real effective angle vector $\gamma$,
 ```math
 U(\gamma)^\dagger X(h)U(\gamma)
 =
 X(h)\prod_{j\in h}\bigl[\cos(2\gamma_j)I+i\sin(2\gamma_j)Z_j\bigr].
 ```
-After restricting to the code space, only terms $z\in C_X^\perp$ survive. Each remaining support is contained in $h$, so its weight is even by $h\cdot z=0$. It therefore belongs to $C_Z$, and $X(h)Z(z)$ acts as the identity on the code space. This gives
+After restricting to the code space, only terms $z\in C_X^\perp$ survive. Each remaining support is contained in $h$, so its weight is even by $h\cdot z=0$. It therefore belongs to $C_Z$, and $X(h)Z(z)$ acts as the identity on the code space. This gives the syndrome moment identity (1).
 ```math
 M_h(\gamma)=\mathbb E_\gamma Y_h
 =
@@ -41,7 +41,6 @@ M_h(\gamma)=\mathbb E_\gamma Y_h
 (-1)^{|z|/2}
 \prod_{j\in z}\sin(2\gamma_j)
 \prod_{j\in h\setminus z}\cos(2\gamma_j).
-\tag{1}
 ```
 All these restricted operators are scalar. Thus the full syndrome law is independent of the encoded input, even with a reference. Indeed the $Y_h$ form the character basis of the syndrome distribution. If $X(h)=\prod_i X(h_i)^{u_i}$ and the $i$-th check reports $(-1)^{s_i}$, then $Y_h=(-1)^{u\cdot s}$. Fourier inversion determines the probability of every $s$ from the moments.
 
