@@ -19,8 +19,8 @@ Let $W$ be the drive propagator over the interval, $T_R$ the product of the sele
 ```math
 \begin{aligned}
 p_s^{\mathrm{drive}}
- &=\operatorname{Tr}\!\left[\Pi_s W_R U(\gamma)\rho U(\gamma)^\dagger W_R^\dagger\right]\\
- &=\operatorname{Tr}\!\left[\Pi_s U(\gamma)\rho U(\gamma)^\dagger\right]
+ &=\mathrm{Tr}\!\left[\Pi_s W_R U(\gamma)\rho U(\gamma)^\dagger W_R^\dagger\right]\\
+ &=\mathrm{Tr}\!\left[\Pi_s U(\gamma)\rho U(\gamma)^\dagger\right]
  =p_s.
 \end{aligned}
 ```
