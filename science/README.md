@@ -10,4 +10,5 @@ The main result applies to one-logical-qubit CSS codes with even $Z$ stabilizers
 | Why does the support of logical $Z$ decide accessible calibration? | [Address theorem and proof](address_theorem.md) |
 | How do I choose checks, run a shot and recover the signs? | [Circuit, sample bounds and extraction noise](protocol.md) |
 | How do extraction faults change the scores and the lower bound? | [Extraction robustness](extraction.md) |
+| How does a known protected drive affect the calibration record on the same patch? | [Rotated-patch bridge](protected_rotated_patch.md) |
 | What does the result add to earlier coherent calibration? | [Related work](../references/RELATED_WORK.md) |
