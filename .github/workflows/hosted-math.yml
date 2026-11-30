@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env:
-      CAPTURE_REVISION: b6d7b340d89e52ece54eb286f83742a56108c6c0
+      CAPTURE_REVISION: 8d6987056f52f8085414a4249a6eda7ffb4a81d0
       REPRESENTATIVE_PAGE: README.md
     steps:
       - name: Check out the validation helpers
