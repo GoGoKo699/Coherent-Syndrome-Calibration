@@ -14,7 +14,7 @@ The educational anchor is **John Preskill, *Quantum Information*, Chapter 7, “
 | [§7.14](https://www.preskill.caltech.edu/ph219/chap7_26_6A.pdf#page=49) | 43–44 | Restricting operators to a set of sites and locating logical operators on its complement. |
 | [§§7.18.2–7.18.4](https://www.preskill.caltech.edu/ph219/chap7_26_6A.pdf#page=60) | 54–55 | Geometric intuition for CSS boundaries and logical strings. The rotated patch in this project uses its own check layout. |
 
-The [milestone map](MILESTONES.md) uses these foundations before introducing the project's three additional steps. They are the parity calculation for coherent drift, the exact criterion for trusted bias sites, and the signed estimators for ordinary syndrome records.
+The [milestone map](MILESTONES.md) uses these foundations before introducing the project's three additional steps. They are the parity calculation for coherent drift, the exact criterion for trusted bias sites, and the signed estimators for ordinary syndrome records. The [rotated-patch bridge](../science/protected_rotated_patch.md) applies the same CSS check spaces and syndrome projectors to protected logical evolution and to recovery with known rotations.
 
 ## Translate the CSS notation
 

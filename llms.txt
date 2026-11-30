@@ -7,6 +7,7 @@
 - [Model](science/model.md): binary CSS spaces, odd logical parity, the drift layer and the observable syndrome law.
 - [Address theorem](science/address_theorem.md): residual sign ambiguity, adaptive calibration, exact logical support condition and logical corrections.
 - [Calibration protocol](science/protocol.md): Pauli toggles, signed phase pulses, classical scores, finite-sample bounds and extraction-noise conditions.
+- [Rotated-patch bridge](science/protected_rotated_patch.md): calibration, known-unitary recovery and protected logical control on the unchanged patch.
 - [Extraction faults](science/extraction.md): robustness of the estimator and an explicit limit to transferring the converse.
 - [Related work](references/RELATED_WORK.md): what syndrome calibration and the coherent-sign no-go already establish.
 - [Bibliography](references/references.bib): sources and teaching anchor.

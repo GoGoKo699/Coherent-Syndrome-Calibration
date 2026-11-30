@@ -368,8 +368,8 @@ The first 12 milestones develop the model from Pauli supports and check extracti
 
 **Understanding target.** Explain how odd parity removes the logical sign from the syndrome distribution, how a logical support fixes that sign and how the two-stage circuit learns the useful sign quotient.
 
-**Dependencies and role.** M01–M29. Synthesizes the project from the physical experiment through its implications and scope.
+**Dependencies and role.** M01–M29. Synthesizes the project from the physical experiment through its implications and scope. Relate calibration to known-drift recovery and fault-transparent control on the same rotated patch.
 
-**Conceptual connection.** The result specifies which trusted control sites are necessary and sufficient in the stated access model, provides a parallel attaining circuit and distinguishes spatial access from statistical and extraction costs.
+**Conceptual connection.** The result specifies which trusted control sites are necessary and sufficient in the stated access model, provides a parallel attaining circuit and distinguishes spatial access from statistical and extraction costs. A calibrated phase-bias site counts an address, while the protected gate counts qubits per Hamiltonian term.
 
-**Read.** [Model](../science/model.md), [Address theorem](../science/address_theorem.md), [Calibration protocol](../science/protocol.md), [Extraction with faults](../science/extraction.md).
+**Read.** [Model](../science/model.md), [Address theorem](../science/address_theorem.md), [Calibration protocol](../science/protocol.md), [Extraction with faults](../science/extraction.md), [Rotated-patch bridge](../science/protected_rotated_patch.md).
